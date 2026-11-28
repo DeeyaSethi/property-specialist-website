@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
 import Badge from "../(site)/components/ui/Badge";
@@ -8,7 +9,7 @@ import { TEL_HREF, whatsapp } from "../lib/contact";
 export const metadata: Metadata = {
   title: "Finance & Loans",
   description:
-    "Home loans, loan against property and NRI support through lenders we work with.",
+    "Home loans, loan against property and NRI support in Delhi NCR, arranged through lenders we have worked with for years. Ask us what you qualify for.",
   alternates: { canonical: "/finance" },
 };
 
@@ -35,8 +36,8 @@ export default function FinancePage() {
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
               <Image
-                src="/images/sonipat-plots.png"
-                alt="A gated plotted development in Delhi NCR"
+                src="/images/hero-buyers.jpg"
+                alt="Homes in Delhi NCR"
                 fill
                 sizes="(max-width: 1024px) 90vw, 560px"
                 className="object-cover"
@@ -49,7 +50,12 @@ export default function FinancePage() {
 
       <Section bg="muted" className="border-t border-gray-200">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-10">What we help arrange</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-4">What we help arrange</h2>
+          <p className="text-lg text-gray-600 mb-10 max-w-2xl mx-auto">
+            Buying a plot or a home is as much about the funding as the land. We have worked with the same set
+            of lenders for years, so we can tell you early what you are likely to qualify for, and keep the
+            paperwork moving.
+          </p>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="premium-card p-7 rounded-xl text-center">
               <h3 className="text-lg font-bold text-(--color-navy) mb-2">Home loans</h3>
@@ -66,6 +72,16 @@ export default function FinancePage() {
               </p>
             </div>
           </div>
+          <p className="mt-10 text-gray-600">
+            Building or developing at scale? See our{" "}
+            <Link
+              href="/project-finance"
+              className="font-semibold text-(--color-navy) hover:text-(--color-gold)"
+            >
+              project finance for builders and developers
+            </Link>
+            .
+          </p>
         </div>
       </Section>
 

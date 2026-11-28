@@ -10,7 +10,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Farmland & Plots near Vrindavan",
   description:
-    "Plots and farmland near Vrindavan and Mathura, close to the temples, Parikrama Marg and the Yamuna Expressway. We check MVDA approval and clear title, and walk the site with you.",
+    "Plots and farmland near Vrindavan and Mathura, close to the temples, Parikrama Marg and the Yamuna Expressway. We check MVDA approval and clear title first.",
   alternates: { canonical: "/farmland-near-vrindavan" },
 };
 

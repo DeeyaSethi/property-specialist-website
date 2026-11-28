@@ -10,7 +10,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Plots & Farmhouse Land in Gurgaon",
   description:
-    "Plots and farmhouse land in Gurgaon, from New Gurgaon and the Dwarka Expressway belt to Sohna and Pataudi. We check DTCP approval and title, and visit the site with you.",
+    "Plots and farmhouse land in Gurgaon, from New Gurgaon and the Dwarka Expressway belt to Sohna and Pataudi. We check DTCP approval and clear title before you buy.",
   alternates: { canonical: "/plots-in-gurgaon" },
 };
 

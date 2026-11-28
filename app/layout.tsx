@@ -17,13 +17,13 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://propertyspecialist.in"),
+  metadataBase: new URL("https://www.propertyspecialist.in"),
   title: {
     default: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
     template: "%s | Property Specialist",
   },
   description:
-    "Plots and farmland in Vrindavan, Sonipat and Gurgaon. 16 years helping buyers find the right land. We check approvals and title before we recommend it, and we visit the site with you. Call or WhatsApp.",
+    "Plots and farmland in Vrindavan, Sonipat and Gurgaon. 16 years in real estate. We check approvals and title, and visit the site with you. Call or WhatsApp.",
   icons: {
     icon: "/images/logo-no-bg.png",
     apple: "/images/logo-no-bg.png",
@@ -33,10 +33,23 @@ export const metadata: Metadata = {
     title: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
     description:
       "Plots and farmland in Vrindavan, Sonipat and Gurgaon. 16 years in real estate. We check approvals and title, and visit the site with you. Call or WhatsApp.",
-    url: "https://propertyspecialist.in",
+    url: "https://www.propertyspecialist.in",
     siteName: "Property Specialist",
+    locale: "en_IN",
+    images: [
+      {
+        url: "/images/ResidentialProperties.jpg",
+        alt: "Property Specialist, plots and farmland in Delhi NCR and Vrindavan",
+      },
+    ],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
+    description:
+      "Plots and farmland in Delhi NCR and Vrindavan. 16 years in real estate. We check approvals and title. Call or WhatsApp.",
+    images: ["/images/ResidentialProperties.jpg"],
+  },
   alternates: { canonical: "/" },
 };
 
@@ -81,10 +94,33 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "RealEstateAgent",
               name: "Property Specialist",
-              url: "https://propertyspecialist.in",
+              url: "https://www.propertyspecialist.in",
+              image: "https://www.propertyspecialist.in/images/logo-no-bg.png",
+              logo: "https://www.propertyspecialist.in/images/logo-no-bg.png",
               areaServed: ["Vrindavan", "Mathura", "Sonipat", "Gurgaon", "Delhi NCR", "Noida"],
-              address: { "@type": "PostalAddress", addressCountry: "IN" },
+              address: {
+                "@type": "PostalAddress",
+                streetAddress:
+                  "Cottage No 13 A, Balraj Khanna Marg, near Shadipur Metro Station, Patel Nagar",
+                addressLocality: "New Delhi",
+                addressRegion: "Delhi",
+                addressCountry: "IN",
+              },
               telephone: "+919910070102",
+              openingHoursSpecification: {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                  "Sunday",
+                ],
+                opens: "09:00",
+                closes: "19:00",
+              },
               sameAs: ["https://www.instagram.com/propertyspecialist.in/"],
               knowsAbout: [
                 "Residential plots",

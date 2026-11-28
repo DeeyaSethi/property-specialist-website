@@ -36,7 +36,7 @@ export default function BuyersPage() {
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
               <Image
                 src="/images/ResidentialProperties.jpg"
-                alt="Buying a plot or home"
+                alt="Residential plots in Delhi NCR"
                 fill
                 sizes="(max-width: 1024px) 90vw, 560px"
                 className="object-cover"

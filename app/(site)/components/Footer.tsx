@@ -17,6 +17,7 @@ const COLUMNS = [
       { href: "/buyers", label: "Home buyers" },
       { href: "/investors", label: "Investors" },
       { href: "/finance", label: "Finance & loans" },
+      { href: "/project-finance", label: "Project finance" },
     ],
   },
   {
@@ -46,7 +47,7 @@ export default function Footer() {
               <span className="font-bold text-xl font-serif text-white">Property Specialist</span>
             </div>
             <p className="text-sm text-white/80">
-              Plots and farmland in Vrindavan, Sonipat and Gurgaon.
+              Plots and farmland across Delhi NCR and Vrindavan, plus home loans and project funding.
             </p>
             <a
               href={TEL_HREF}
@@ -57,6 +58,14 @@ export default function Footer() {
             <p className="text-sm text-white/80">
               Cottage No 13 A, Balraj Khanna Marg, near Shadipur Metro Station, Patel Nagar, New Delhi
             </p>
+            <a
+              href="https://www.instagram.com/propertyspecialist.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm font-medium text-white/80 hover:text-(--color-royal-gold) transition-colors"
+            >
+              Instagram @propertyspecialist.in
+            </a>
           </div>
 
           {COLUMNS.map((col) => (
