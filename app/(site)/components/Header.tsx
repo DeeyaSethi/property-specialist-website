@@ -6,6 +6,7 @@ import Image from "next/image";
 
 const NAV = [
   { href: "/listings", label: "Plots" },
+  { href: "/finance", label: "Finance" },
   { href: "/about", label: "About" },
 ];
 

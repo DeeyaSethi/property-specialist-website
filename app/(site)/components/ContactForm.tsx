@@ -80,6 +80,8 @@ export default function ContactForm() {
         <select id="type" name="type" className={inputCls} defaultValue="Buyer">
           <option>Buyer</option>
           <option>Investor</option>
+          <option>Home loan / finance</option>
+          <option>Builder / project funding</option>
         </select>
       </div>
       {/* honeypot: real people leave this empty */}

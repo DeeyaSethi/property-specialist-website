@@ -29,30 +29,53 @@ const LOCATIONS = [
   },
 ];
 
-const SERVICES = [
-  {
-    href: "/investors",
-    img: "/images/investors.jpg",
-    title: "Investors & HNIs",
-    line: "Land picked for investors, with approvals and title checked first.",
-  },
-  {
-    href: "/buyers",
-    img: "/images/hero-buyers.jpg",
-    title: "Home buyers",
-    line: "Help finding and buying a plot or home across Delhi NCR and Vrindavan.",
-  },
-  {
-    href: "/finance",
-    img: "/images/Finance.jpg",
-    title: "Finance & loans",
-    line: "Home loans, loan against property and NRI support.",
-  },
-];
-
 export default function Home() {
   return (
     <main className="font-sans">
+      <script
+        suppressHydrationWarning
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "Which areas do you serve?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Delhi NCR (Sonipat, Gurgaon, Delhi) and Vrindavan, plus the areas nearby.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What types of land do you cover?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Mainly residential plots, farmland and farmhouse plots across Vrindavan, Sonipat and Gurgaon.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you arrange finance as well?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Yes. For buyers we arrange home loans and loan against property. For builders and developers we arrange larger project funding, from ₹20 crore upward, through banks and NBFCs. Mention it when you call and we will take it from there.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What makes Property Specialist different?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "We tell you what a plot is really worth, not just the asking price, and there is no pressure. You deal with us directly and we stay involved through registry.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
       {/* Contact banner (homepage only) */}
       <div className="bg-(--color-navy) text-white py-2.5 px-6 flex justify-between items-center text-sm md:text-base border-b border-white/10 shadow-sm">
         <div className="flex items-center gap-2">
@@ -76,14 +99,17 @@ export default function Home() {
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div className="text-center lg:text-left animate-fade-in-up">
             <div className="mb-6 flex justify-center lg:justify-start">
-              <Badge>Plots &amp; farmland in Delhi NCR &amp; Vrindavan</Badge>
+              <Badge>Property &amp; finance, since 2010</Badge>
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-(--color-navy) leading-[1.08] mb-5">
-              Residential Plots &amp; Farmland in Vrindavan, Sonipat &amp; Gurgaon
+            <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-4">
+              Plots, farmland and the finance to buy them
             </h1>
-            <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-              Straight answers on price, approvals and what a plot is actually worth. We check the paperwork
-              and walk the site with you.
+            <p className="text-xl md:text-2xl font-semibold text-(--color-navy)/80 mb-5">
+              In Sonipat, Gurgaon and Vrindavan
+            </p>
+            <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+              We help you find the right land and check the title and approvals, and we arrange home loans and
+              project funding when you need them. Straight answers, and we walk the site with you.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start mb-10">
               <Button href="#contact">Talk to us</Button>
@@ -126,6 +152,83 @@ export default function Home() {
                 In real estate
                 <br />
                 &#8377;250 cr+ closed
+              </div>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* What we do - the two verticals */}
+      <Section bg="white" width="wide" className="border-t border-gray-200">
+        <div className="text-center max-w-2xl mx-auto mb-10">
+          <div className="mb-5 flex justify-center">
+            <Badge>Property &amp; finance</Badge>
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">Two sides to our work</h2>
+          <p className="text-lg text-gray-600">
+            Property Specialist brings together two kinds of work that usually sit apart: finding the right
+            land, and arranging the money behind it. Many of our clients use both, often on the same deal.
+          </p>
+        </div>
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="premium-card rounded-xl overflow-hidden flex flex-col">
+            <div className="relative h-52">
+              <Image
+                src="/images/LuxuryFarmhouses.jpg"
+                alt="Farmland and farmhouse plots in Delhi NCR"
+                fill
+                sizes="(max-width: 768px) 90vw, 560px"
+                className="object-cover"
+              />
+            </div>
+            <div className="p-7 flex-1 flex flex-col">
+              <h3 className="text-2xl font-bold text-(--color-navy) mb-2">Plots &amp; farmland</h3>
+              <p className="text-gray-600 mb-5 flex-1">
+                We help you find, check and buy residential plots and farmland in Sonipat, Gurgaon and around
+                Vrindavan. We give you an honest read on what the land is worth, verify the title and
+                approvals, and visit every site with you before you commit.
+              </p>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                <Link href="/listings" className="font-semibold text-(--color-navy) hover:text-(--color-gold)">
+                  Browse plots &rarr;
+                </Link>
+                <Link href="/buyers" className="text-sm font-medium text-gray-500 hover:text-(--color-navy)">
+                  For home buyers
+                </Link>
+                <Link href="/investors" className="text-sm font-medium text-gray-500 hover:text-(--color-navy)">
+                  For investors
+                </Link>
+              </div>
+            </div>
+          </div>
+          <div className="premium-card rounded-xl overflow-hidden flex flex-col">
+            <div className="relative h-52 bg-(--color-navy)">
+              <Image
+                src="/images/developers.jpg"
+                alt="Builder and developer project finance"
+                fill
+                sizes="(max-width: 768px) 90vw, 560px"
+                className="object-cover"
+              />
+            </div>
+            <div className="p-7 flex-1 flex flex-col">
+              <h3 className="text-2xl font-bold text-(--color-navy) mb-2">Finance &amp; funding</h3>
+              <p className="text-gray-600 mb-5 flex-1">
+                The other side is the money. For a home buyer, that means a home loan, a loan against
+                property, or support if you are buying from abroad. For a builder or a business, it means
+                project funding from &#8377;20 crore upward, arranged through banks and NBFCs we deal with
+                regularly.
+              </p>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                <Link href="/finance" className="font-semibold text-(--color-navy) hover:text-(--color-gold)">
+                  Home loans &amp; LAP &rarr;
+                </Link>
+                <Link
+                  href="/project-finance"
+                  className="font-semibold text-(--color-navy) hover:text-(--color-gold)"
+                >
+                  Project finance for builders &rarr;
+                </Link>
               </div>
             </div>
           </div>
@@ -184,48 +287,11 @@ export default function Home() {
             />
           </div>
           <p className="text-gray-600 text-lg md:text-xl leading-relaxed max-w-2xl">
-            16 years in real estate and &#8377;250+ crore in deals closed, across Delhi NCR and Vrindavan.
+            16 years in real estate and &#8377;250 crore+ in deals closed, across Delhi NCR and Vrindavan.
             Manoj will tell you what a plot is really worth, and stay straight with you from the first call
             through registry.
           </p>
           <Button href="/about">More about Manoj</Button>
-        </div>
-      </Section>
-
-      {/* How we help */}
-      <Section bg="muted" width="wide" className="border-t border-gray-200">
-        <div className="text-center max-w-2xl mx-auto mb-10">
-          <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">How we help</h2>
-          <p className="text-lg text-gray-600">
-            Whether you&apos;re buying land to live on, to invest, or to build.
-          </p>
-        </div>
-        <div className="grid gap-6 md:grid-cols-3">
-          {SERVICES.map((svc) => (
-            <Link
-              key={svc.href}
-              href={svc.href}
-              className="group premium-card rounded-xl overflow-hidden flex flex-col"
-            >
-              <div className="relative h-48">
-                <Image
-                  src={svc.img}
-                  alt={svc.title}
-                  fill
-                  sizes="(max-width: 768px) 90vw, 360px"
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-              <div className="p-6 flex-1 flex flex-col">
-                <h3 className="text-xl font-bold text-(--color-navy) mb-2">{svc.title}</h3>
-                <p className="text-gray-600 text-sm mb-4 flex-1">{svc.line}</p>
-                <span className="flex items-center text-(--color-navy) font-semibold group-hover:text-(--color-gold) transition-colors">
-                  Learn more
-                  <span className="ml-2 group-hover:translate-x-1 transition-transform">&rarr;</span>
-                </span>
-              </div>
-            </Link>
-          ))}
         </div>
       </Section>
 
@@ -252,6 +318,12 @@ export default function Home() {
                   question: "What types of land do you cover?",
                   answer:
                     "Mainly residential plots, farmland and farmhouse plots across Vrindavan, Sonipat and Gurgaon.",
+                },
+                {
+                  id: "finance",
+                  question: "Do you arrange finance as well?",
+                  answer:
+                    "Yes. For buyers we arrange home loans and loan against property. For builders and developers we arrange larger project funding, from ₹20 crore upward, through banks and NBFCs. Mention it when you call and we will take it from there.",
                 },
                 {
                   id: "different",
