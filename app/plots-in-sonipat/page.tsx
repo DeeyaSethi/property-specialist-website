@@ -20,7 +20,6 @@ export default async function PlotsInSonipatPage() {
       <Hero
         image="/images/sonipat-farmhouse.png"
         imageAlt="Plots and farmland in Sonipat and Kundli"
-        badge="Sonipat & Kundli, Haryana"
         title="Plots & farmland in Sonipat & Kundli"
         subtitle="Where to buy near NH-44, the KMP Expressway and the Rajiv Gandhi Education City belt, and what to check before you pay."
       >

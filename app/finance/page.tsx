@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
 import Hero from "../(site)/components/ui/Hero";
 import { TEL_HREF, PHONE_DISPLAY, EMAIL, whatsapp } from "../lib/contact";
 
@@ -180,7 +179,6 @@ export default function FinancePage() {
       <Hero
         image="/images/hero-developers.jpg"
         imageAlt="Real estate and corporate funding for builders and developers"
-        badge="Real estate & corporate funding"
         size="tall"
         title={<>Real estate and corporate funding, up to &#8377;3,000 crore</>}
         subtitle={
@@ -352,9 +350,6 @@ export default function FinancePage() {
       {/* Contact */}
       <Section id="contact" bg="white" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto">
-          <div className="mb-6 flex justify-center">
-            <Badge>Talk to us about finance</Badge>
-          </div>
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-(--color-navy)">
             Tell us what you need to fund
           </h2>

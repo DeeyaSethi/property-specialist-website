@@ -18,7 +18,6 @@ export default function PlotsInDelhiNcrPage() {
       <Hero
         image="/images/DelhiNCRSkyline.jpg"
         imageAlt="Delhi NCR skyline and expressways"
-        badge="Delhi NCR"
         title="Plots & farmhouse land across Delhi NCR"
         subtitle={
           <>

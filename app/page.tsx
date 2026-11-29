@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import Section from "./(site)/components/ui/Section";
 import Button from "./(site)/components/ui/Button";
-import Badge from "./(site)/components/ui/Badge";
 import Hero from "./(site)/components/ui/Hero";
 import Accordion from "./(site)/components/ui/Accordion";
 import { TEL_HREF, PHONE_DISPLAY, whatsapp } from "./lib/contact";
@@ -116,7 +115,6 @@ export default function Home() {
       <Hero
         image="/images/ResidentialProperties.jpg"
         imageAlt="Residential plots and farmland in Delhi NCR"
-        badge="Property & finance, since 2010"
         size="tall"
         title="Real estate and finance, under one roof"
         subtitle={
@@ -150,9 +148,6 @@ export default function Home() {
       {/* What we do - the two verticals */}
       <Section bg="white" width="wide" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <div className="mb-5 flex justify-center">
-            <Badge>Property &amp; finance</Badge>
-          </div>
           <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">Two sides to our work</h2>
           <p className="text-lg text-gray-600">
             Property Specialist brings together two kinds of work that usually sit apart: finding the right
@@ -328,9 +323,6 @@ export default function Home() {
       {/* Contact */}
       <Section id="contact" bg="muted" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto">
-          <div className="mb-6 flex justify-center">
-            <Badge>Have a plot in mind?</Badge>
-          </div>
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-(--color-navy)">
             Want to see some plots?
           </h2>

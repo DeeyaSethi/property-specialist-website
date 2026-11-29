@@ -19,7 +19,6 @@ export default function ContactPage() {
       <Hero
         image="/images/DelhiNCRSkyline.jpg"
         imageAlt="Property Specialist, plots and funding across Delhi NCR"
-        badge="Get in touch"
         title="Contact us"
         subtitle="Whether you are buying land, arranging a home loan, or funding a project, tell us what you need and we will get back to you quickly. We answer the phone every day, 9 AM to 7 PM."
       />

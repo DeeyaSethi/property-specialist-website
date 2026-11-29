@@ -21,7 +21,6 @@ export default function PlotsInKhatuShyamPage() {
       <Hero
         image="/images/khatu-shyam.jpg"
         imageAlt="Plots and open land near the Khatu Shyam temple town in Rajasthan"
-        badge="Khatu, Sikar district, Rajasthan"
         title="Plots in and around Khatu Shyam"
         subtitle={
           <>

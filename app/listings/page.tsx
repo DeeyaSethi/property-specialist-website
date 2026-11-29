@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
 import Hero from "../(site)/components/ui/Hero";
 import ListingsBrowser from "../(site)/components/ListingsBrowser";
 import { getListings } from "../lib/listings";
@@ -106,7 +105,6 @@ export default async function ListingsPage() {
       <Hero
         image="/images/delhi-ncr-aerial.jpg"
         imageAlt="Aerial view of a residential plotted township in Delhi NCR"
-        badge="Plots & farmland across Delhi NCR & the temple towns"
         size="tall"
         title="Plots and farmland worth buying, across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam"
         subtitle="We help you find the right plot, tell you what it is actually worth, and check the title and approvals before you pay a rupee. We walk the site with you and stay with you right through registry."
@@ -266,9 +264,6 @@ export default async function ListingsPage() {
       {/* Closing CTA */}
       <Section bg="muted" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto">
-          <div className="mb-6 flex justify-center">
-            <Badge>Have a plot in mind?</Badge>
-          </div>
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-(--color-navy)">
             Tell us what you are looking for
           </h2>

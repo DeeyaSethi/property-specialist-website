@@ -20,7 +20,6 @@ export default async function FarmlandNearVrindavanPage() {
       <Hero
         image="/images/vrindavan-luxury.png"
         imageAlt="Plots and farmland near Vrindavan and Mathura"
-        badge="Vrindavan & Mathura, Uttar Pradesh"
         title="Plots & farmland near Vrindavan & Mathura"
         subtitle="Land close to the temples, Parikrama Marg and the Yamuna Expressway. A lot of it sells without clean approvals, so we check MVDA approval and title first."
       >
