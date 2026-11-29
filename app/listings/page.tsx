@@ -14,11 +14,16 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Plots & Farmland for Sale",
   description:
-    "Current plots and farmland for sale in Vrindavan, Sonipat and Gurgaon. Call or WhatsApp us for details and a site visit.",
+    "Current plots and farmland for sale across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam. Call or WhatsApp us for details and a site visit.",
   alternates: { canonical: "/listings" },
 };
 
 const AREAS = [
+  {
+    name: "Delhi NCR",
+    img: "/images/DelhiNCRSkyline.jpg",
+    body: "One region, several very different markets: Sonipat and Kundli in the north, Gurgaon in the south, and the Greater Noida and Yamuna Expressway belt to the east. We help you pick the pocket that fits your budget and your plan, and check the title and approvals before you pay.",
+  },
   {
     name: "Sonipat",
     img: "/images/sonipat-farmhouse.png",
@@ -33,6 +38,16 @@ const AREAS = [
     name: "Vrindavan",
     img: "/images/vrindavan-luxury.png",
     body: "Plots and farmland near the temples, along Parikrama Marg and the Yamuna Expressway. People buy here for a second home close to the dham, for farmland, or to hold land as the Expressway corridor grows. Titles need careful checking in this belt, and that is exactly what we do before you commit.",
+  },
+  {
+    name: "Ayodhya",
+    img: "/images/ayodhya.jpg",
+    body: "Plots in and around Ayodhya, near the Ram Mandir, the new airport and the Naya Ayodhya belt. Demand ran up fast and a lot of land is unapproved, so we buy on the records, checking the Bhulekh title and the ADA approvals before you pay.",
+  },
+  {
+    name: "Khatu Shyam",
+    img: "/images/khatu-shyam.jpg",
+    body: "Land near the Khatu Shyam Ji temple in Sikar, Rajasthan, for second homes, guesthouses and holding. A lot of it sells on faith and hype, so we check the records, the conversion and the approvals before you commit.",
   },
 ];
 
@@ -93,7 +108,7 @@ export default async function ListingsPage() {
         imageAlt="Aerial view of a residential plotted township in Delhi NCR"
         badge="Plots & farmland in Delhi NCR & Vrindavan"
         size="tall"
-        title="Plots and farmland worth buying, in Sonipat, Gurgaon and Vrindavan"
+        title="Plots and farmland worth buying, across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam"
         subtitle="We help you find the right plot, tell you what it is actually worth, and check the title and approvals before you pay a rupee. We walk the site with you and stay with you right through registry."
         stats={[
           { value: "16 yrs", label: "in real estate" },
@@ -118,7 +133,7 @@ export default async function ListingsPage() {
         <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">Areas we cover</h2>
           <p className="text-lg text-gray-600">
-            We stick to three markets we have worked for years, so we know which pockets hold value and which
+            We stick to the markets we have worked for years, so we know which pockets hold value and which
             ones to leave alone. Here is the kind of land in each, and who it tends to suit.
           </p>
         </div>
@@ -219,7 +234,7 @@ export default async function ListingsPage() {
         <div className="max-w-2xl mx-auto text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">Plots available right now</h2>
           <p className="text-lg text-gray-600">
-            A live list of the plots and farmland we currently have, across Sonipat, Gurgaon and Vrindavan.
+            A live list of the plots and farmland we currently have, across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam.
             Prices and availability change often, so call or WhatsApp us for the latest and to book a site
             visit.
           </p>

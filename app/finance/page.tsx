@@ -10,12 +10,12 @@ import { TEL_HREF, PHONE_DISPLAY, EMAIL, whatsapp } from "../lib/contact";
 export const metadata: Metadata = {
   title: "Finance & Funding",
   description:
-    "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹500 crore and above, via banks and NBFCs. Plus home loans, LAP and NRI support for buyers.",
+    "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹3,000 crore, via banks and NBFCs. Plus home loans, LAP and NRI support for buyers.",
   openGraph: {
     type: "website",
     title: "Real Estate & Corporate Funding | Property Specialist",
     description:
-      "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹500 crore and above, plus home loans for buyers.",
+      "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹3,000 crore, plus home loans for buyers.",
     url: "https://www.propertyspecialist.in/finance",
     siteName: "Property Specialist",
     locale: "en_IN",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Real Estate & Corporate Funding | Property Specialist",
     description:
-      "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹500 crore and above, plus home loans for buyers.",
+      "High-value funding for builders, developers and HNIs, from ₹20 crore to ₹3,000 crore, plus home loans for buyers.",
     images: ["/images/hero-developers.jpg"],
   },
   alternates: { canonical: "/finance" },
@@ -150,7 +150,7 @@ export default function FinancePage() {
             "@type": "FinancialService",
             name: "Finance by Property Specialist",
             description:
-              "High-value funding from ₹20 crore to ₹500 crore+ for builders, developers, promoters and HNIs, arranged through banks and NBFCs, plus home loans, loan against property and NRI support for buyers.",
+              "High-value funding from ₹20 crore to ₹3,000 crore for builders, developers, promoters and HNIs, arranged through banks and NBFCs, plus home loans, loan against property and NRI support for buyers.",
             url: "https://www.propertyspecialist.in/finance",
             telephone: "+919910070102",
             areaServed: ["Delhi NCR", "Delhi", "Gurgaon", "Sonipat", "Vrindavan", "India"],
@@ -182,11 +182,11 @@ export default function FinancePage() {
         imageAlt="Real estate and corporate funding for builders and developers"
         badge="Real estate & corporate funding"
         size="tall"
-        title={<>Real estate and corporate funding, &#8377;500 crore and above</>}
+        title={<>Real estate and corporate funding, up to &#8377;3,000 crore</>}
         subtitle={
           <>
             High-value funding for builders, developers, promoters and HNIs, from &#8377;20 crore to
-            &#8377;500 crore and above, arranged through the banks and NBFCs Manoj has worked with for years.
+            &#8377;3,000 crore, arranged through the banks and NBFCs Manoj has worked with for years.
             Home loans and loan against property for buyers too, anywhere in India.
           </>
         }
@@ -220,7 +220,7 @@ export default function FinancePage() {
           </h2>
           <p className="text-lg text-gray-600">
             This is where most of our finance work sits. We arrange high-value funding from &#8377;20 crore to
-            &#8377;500 crore and above for builders, developers, promoters, business owners and HNIs, through
+            &#8377;3,000 crore for builders, developers, promoters, business owners and HNIs, through
             the banks and NBFCs we deal with directly. We are not a lender; our work is understanding the
             transaction, the asset and the numbers, and structuring the funding around them. No professional
             fee to start, and any terms are agreed with you upfront.
