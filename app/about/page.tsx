@@ -151,8 +151,8 @@ export default function AboutPage() {
               <div>
                 <h3 className="text-xl font-bold text-(--color-navy) mb-2">We know these markets</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  We have worked Sonipat, Gurgaon and Vrindavan for years, so we know which pockets hold value
-                  and which ones to leave alone.
+                  We have worked across Delhi NCR and Vrindavan for years, and cover Ayodhya and Khatu Shyam
+                  too, so we know which pockets hold value and which ones to leave alone.
                 </p>
               </div>
             </div>

@@ -106,7 +106,7 @@ export default async function ListingsPage() {
       <Hero
         image="/images/delhi-ncr-aerial.jpg"
         imageAlt="Aerial view of a residential plotted township in Delhi NCR"
-        badge="Plots & farmland in Delhi NCR & Vrindavan"
+        badge="Plots & farmland across Delhi NCR & the temple towns"
         size="tall"
         title="Plots and farmland worth buying, across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam"
         subtitle="We help you find the right plot, tell you what it is actually worth, and check the title and approvals before you pay a rupee. We walk the site with you and stay with you right through registry."
