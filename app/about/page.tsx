@@ -9,7 +9,7 @@ import { TEL_HREF, whatsapp } from "../lib/contact";
 export const metadata: Metadata = {
   title: "About Manoj Sethi",
   description:
-    "Manoj Sethi has worked in real estate since 2010, helping buyers find plots and farmland across Delhi NCR and Vrindavan, with the paperwork checked first.",
+    "Manoj Sethi has worked in real estate since 2010, helping buyers find plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam.",
   alternates: { canonical: "/about" },
 };
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
         badge="About Property Specialist"
         size="tall"
         title="Manoj Sethi"
-        subtitle="I started in real estate in 2010, and I have spent the years since helping families and investors buy plots and farmland across Delhi NCR and Vrindavan. I would rather lose a sale than put you on the wrong piece of land."
+        subtitle="I started in real estate in 2010, and I have spent the years since helping families and investors buy plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam. I would rather lose a sale than put you on the wrong piece of land."
         stats={[{ value: "16 yrs", label: "in real estate" }]}
       >
         <Button href={TEL_HREF} variant="gold">
@@ -49,7 +49,7 @@ export default function AboutPage() {
               </p>
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
                 Real estate became the full-time focus in 2010. Today the work is plots and farmland in
-                Sonipat, Gurgaon and around Vrindavan, along with arranging the funding behind a purchase when
+                Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, along with arranging the funding behind a purchase when
                 a buyer or a builder needs it. Over those years we have closed more than &#8377;250 crore in
                 deals, one honest transaction at a time.
               </p>
@@ -201,7 +201,7 @@ export default function AboutPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-(--color-navy)/85 via-(--color-navy)/40 to-transparent" />
           <div className="absolute bottom-6 left-6 right-6">
             <p className="text-lg md:text-2xl font-medium text-white max-w-2xl leading-snug">
-              We work across Delhi NCR and Vrindavan, and we stay in the pockets we know well. That focus is
+              We work across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, and we stay in the pockets we know well. That focus is
               what lets us tell you plainly which plot is worth your money and which one to pass on.
             </p>
           </div>

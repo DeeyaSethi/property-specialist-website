@@ -48,7 +48,7 @@ export default function Footer() {
               <span className="font-bold text-xl font-serif text-white">Property Specialist</span>
             </div>
             <p className="text-sm text-white/80">
-              Plots and farmland across Delhi NCR and Vrindavan, plus home loans and project funding.
+              Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus home loans and project funding.
             </p>
             <a
               href={TEL_HREF}

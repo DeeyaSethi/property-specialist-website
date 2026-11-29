@@ -79,7 +79,7 @@ export default function Home() {
                 name: "Do you arrange finance as well?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹500 crore and above, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
+                  text: "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹3,000 crore, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
                 },
               },
               {
@@ -122,7 +122,7 @@ export default function Home() {
         subtitle={
           <>
             Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus the funding behind
-            them, from home loans to project finance of &#8377;500 crore and above.
+            them, from home loans to project finance up to &#8377;3,000 crore.
           </>
         }
         note={
@@ -173,8 +173,8 @@ export default function Home() {
             <div className="p-7 flex-1 flex flex-col">
               <h3 className="text-2xl font-bold text-(--color-navy) mb-2">Plots &amp; farmland</h3>
               <p className="text-gray-600 mb-5 flex-1">
-                We help you find, check and buy residential plots and farmland in Sonipat, Gurgaon and around
-                Vrindavan. We give you an honest read on what the land is worth, verify the title and
+                We help you find, check and buy residential plots and farmland across Delhi NCR, Vrindavan,
+                Ayodhya and Khatu Shyam. We give you an honest read on what the land is worth, verify the title and
                 approvals, and visit every site with you before you commit.
               </p>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -201,8 +201,8 @@ export default function Home() {
               <h3 className="text-2xl font-bold text-(--color-navy) mb-2">Finance &amp; funding</h3>
               <p className="text-gray-600 mb-5 flex-1">
                 The other side is the money, and it is where we do our biggest work. For builders, developers,
-                promoters and HNIs, that means high-value funding from &#8377;20 crore to &#8377;500 crore and
-                above, arranged through banks and NBFCs. For a home buyer, it means a home loan, a loan against
+                promoters and HNIs, that means high-value funding from &#8377;20 crore to &#8377;3,000 crore,
+                arranged through banks and NBFCs. For a home buyer, it means a home loan, a loan against
                 property, or support if you are buying from abroad.
               </p>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -311,7 +311,7 @@ export default function Home() {
                   id: "finance",
                   question: "Do you arrange finance as well?",
                   answer:
-                    "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹500 crore and above, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
+                    "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹3,000 crore, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
                 },
                 {
                   id: "different",
