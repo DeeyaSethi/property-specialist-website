@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 type SectionProps = React.PropsWithChildren<{
   id?: string;
   bg?: "default" | "muted" | "white" | "gradient";
@@ -5,6 +7,8 @@ type SectionProps = React.PropsWithChildren<{
   size?: "sm" | "md" | "lg";
   /** Content width: default (max-w-6xl) or wide (max-w-7xl). */
   width?: "default" | "wide";
+  /** Reveal the content on scroll (default true). Set false to opt out. */
+  reveal?: boolean;
   className?: string;
 }>;
 
@@ -13,6 +17,7 @@ export default function Section({
   bg = "default",
   size = "md",
   width = "default",
+  reveal = true,
   className = "",
   children,
 }: SectionProps) {
@@ -29,7 +34,9 @@ export default function Section({
   const maxW = width === "wide" ? "max-w-7xl" : "max-w-6xl";
   return (
     <section id={id} className={`${bgClass} ${className}`}>
-      <div className={`mx-auto ${maxW} px-6 ${space}`}>{children}</div>
+      <div className={`mx-auto ${maxW} px-6 ${space}`}>
+        {reveal ? <Reveal>{children}</Reveal> : children}
+      </div>
     </section>
   );
 }

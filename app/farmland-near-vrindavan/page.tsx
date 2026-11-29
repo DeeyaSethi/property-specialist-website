@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
+import Hero from "../(site)/components/ui/Hero";
 import CityListings from "../(site)/components/CityListings";
 import { TEL_HREF, whatsapp } from "../lib/contact";
 
@@ -17,21 +17,25 @@ export const metadata: Metadata = {
 export default async function FarmlandNearVrindavanPage() {
   return (
     <main className="font-sans">
-      <Section bg="gradient" size="lg">
-        <div className="max-w-3xl">
-          <div className="mb-6">
-            <Badge>Vrindavan &amp; Mathura, Uttar Pradesh</Badge>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-5">Plots &amp; farmland near Vrindavan &amp; Mathura</h1>
-          <p className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
-            Land close to the temples, Parikrama Marg and the Yamuna Expressway. A lot of it sells without clean approvals, so we check MVDA approval and title first.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3">
-            <Button href={TEL_HREF}>Call us</Button>
-            <Button href={whatsapp("Hi, I'm interested in farmland near Vrindavan")} target="_blank" rel="noopener noreferrer" variant="secondary">Ask on WhatsApp</Button>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/vrindavan-luxury.png"
+        imageAlt="Plots and farmland near Vrindavan and Mathura"
+        badge="Vrindavan & Mathura, Uttar Pradesh"
+        title="Plots & farmland near Vrindavan & Mathura"
+        subtitle="Land close to the temples, Parikrama Marg and the Yamuna Expressway. A lot of it sells without clean approvals, so we check MVDA approval and title first."
+      >
+        <Button href={TEL_HREF} variant="gold">
+          Call us
+        </Button>
+        <Button
+          href={whatsapp("Hi, I'm interested in farmland near Vrindavan")}
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outlineLight"
+        >
+          Ask on WhatsApp
+        </Button>
+      </Hero>
 
       <CityListings city="Vrindavan" title="Land we have near Vrindavan right now" />
 

@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
+import Hero from "../(site)/components/ui/Hero";
 import { TEL_HREF, whatsapp } from "../lib/contact";
 
 export const metadata: Metadata = {
@@ -19,45 +19,22 @@ export default function AboutPage() {
   return (
     <main className="font-sans">
       {/* Hero */}
-      <Section bg="gradient" size="lg" width="wide" className="overflow-hidden">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="text-center lg:text-left">
-            <div className="mb-6 flex justify-center lg:justify-start">
-              <Badge>About Property Specialist</Badge>
-            </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-(--color-navy) leading-[1.08] mb-5">
-              Manoj Sethi
-            </h1>
-            <p className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              I started in real estate in 2010, and I have spent the years since helping families and
-              investors buy plots and farmland across Delhi NCR and Vrindavan. I would rather lose a sale than
-              put you on the wrong piece of land.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-              <Button href={TEL_HREF}>Call us</Button>
-              <Button href="#how-we-work" variant="secondary">
-                How we work
-              </Button>
-            </div>
-          </div>
-          <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
-              <Image
-                src="/images/hero-investors.jpg"
-                alt="Manoj Sethi, Property Specialist"
-                fill
-                sizes="(max-width: 1024px) 90vw, 560px"
-                className="object-cover"
-                priority
-              />
-            </div>
-            <div className="absolute -bottom-5 -right-4 sm:-right-5 bg-white rounded-2xl shadow-lg ring-1 ring-black/5 px-5 py-4 text-center">
-              <div className="font-serif text-3xl font-bold text-(--color-navy) leading-none">16</div>
-              <div className="text-sm text-gray-600 mt-1">Years in real estate</div>
-            </div>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/hero-investors.jpg"
+        imageAlt="Manoj Sethi, Property Specialist"
+        badge="About Property Specialist"
+        size="tall"
+        title="Manoj Sethi"
+        subtitle="I started in real estate in 2010, and I have spent the years since helping families and investors buy plots and farmland across Delhi NCR and Vrindavan. I would rather lose a sale than put you on the wrong piece of land."
+        stats={[{ value: "16 yrs", label: "in real estate" }]}
+      >
+        <Button href={TEL_HREF} variant="gold">
+          Call us
+        </Button>
+        <Button href="#how-we-work" variant="outlineLight">
+          How we work
+        </Button>
+      </Hero>
 
       {/* Background */}
       <Section id="expertise" className="border-t border-gray-200">
@@ -108,11 +85,11 @@ export default function AboutPage() {
             person, a deal does not fall between two desks.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/finance" className="font-semibold text-(--color-navy) hover:text-(--color-gold)">
+            <Link href="/finance#buyers" className="font-semibold text-(--color-navy) hover:text-(--color-gold)">
               Home loans &amp; finance &rarr;
             </Link>
             <Link
-              href="/project-finance"
+              href="/finance#builders"
               className="font-semibold text-(--color-navy) hover:text-(--color-gold)"
             >
               Project finance for builders &rarr;

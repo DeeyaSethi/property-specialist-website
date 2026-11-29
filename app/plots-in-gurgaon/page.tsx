@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
+import Hero from "../(site)/components/ui/Hero";
 import CityListings from "../(site)/components/CityListings";
 import { TEL_HREF, whatsapp } from "../lib/contact";
 
@@ -10,28 +10,32 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Plots & Farmhouse Land in Gurgaon",
   description:
-    "Plots and farmhouse land in Gurgaon, from New Gurgaon and the Dwarka Expressway belt to Sohna and Pataudi. We check DTCP approval and clear title before you buy.",
+    "Plots and farmhouse land in Gurgaon, from New Gurgaon and the Dwarka Expressway belt to Sohna and Pataudi. We check DTCP approval and clear title.",
   alternates: { canonical: "/plots-in-gurgaon" },
 };
 
 export default async function PlotsInGurgaonPage() {
   return (
     <main className="font-sans">
-      <Section bg="gradient" size="lg">
-        <div className="max-w-3xl">
-          <div className="mb-6">
-            <Badge>Gurgaon (Gurugram), Haryana</Badge>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-5">Plots &amp; farmhouse land in Gurgaon</h1>
-          <p className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
-            The plot and farmhouse side of Gurgaon, from New Gurgaon and the Dwarka Expressway belt to the farmhouse pockets near Sohna, with a straight read on what your budget actually gets.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3">
-            <Button href={TEL_HREF}>Call us</Button>
-            <Button href={whatsapp("Hi, I'm looking for plots in Gurgaon")} target="_blank" rel="noopener noreferrer" variant="secondary">Ask on WhatsApp</Button>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/gurgaon-skyline.png"
+        imageAlt="Plots and farmhouse land in Gurgaon"
+        badge="Gurgaon (Gurugram), Haryana"
+        title="Plots & farmhouse land in Gurgaon"
+        subtitle="The plot and farmhouse side of Gurgaon, from New Gurgaon and the Dwarka Expressway belt to the farmhouse pockets near Sohna, with a straight read on what your budget actually gets."
+      >
+        <Button href={TEL_HREF} variant="gold">
+          Call us
+        </Button>
+        <Button
+          href={whatsapp("Hi, I'm looking for plots in Gurgaon")}
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outlineLight"
+        >
+          Ask on WhatsApp
+        </Button>
+      </Hero>
 
       <CityListings city="Gurgaon" title="Plots we have in Gurgaon right now" />
 

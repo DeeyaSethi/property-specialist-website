@@ -19,20 +19,16 @@ const playfairDisplay = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.propertyspecialist.in"),
   title: {
-    default: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
+    default: "Plots, Farmland & Real Estate Funding | Property Specialist",
     template: "%s | Property Specialist",
   },
   description:
-    "Plots and farmland in Vrindavan, Sonipat and Gurgaon. 16 years in real estate. We check approvals and title, and visit the site with you. Call or WhatsApp.",
-  icons: {
-    icon: "/images/logo-no-bg.png",
-    apple: "/images/logo-no-bg.png",
-  },
+    "Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus home loans and project funding. We check title and approvals and visit with you.",
   openGraph: {
     type: "website",
-    title: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
+    title: "Plots, Farmland & Real Estate Funding | Property Specialist",
     description:
-      "Plots and farmland in Vrindavan, Sonipat and Gurgaon. 16 years in real estate. We check approvals and title, and visit the site with you. Call or WhatsApp.",
+      "Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus home loans and project funding. We check title and approvals and visit with you.",
     url: "https://www.propertyspecialist.in",
     siteName: "Property Specialist",
     locale: "en_IN",
@@ -45,9 +41,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plots & Farmland in Vrindavan, Sonipat & Gurgaon | Property Specialist",
+    title: "Plots, Farmland & Real Estate Funding | Property Specialist",
     description:
-      "Plots and farmland in Delhi NCR and Vrindavan. 16 years in real estate. We check approvals and title. Call or WhatsApp.",
+      "Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus home loans and project funding. Title and approvals checked.",
     images: ["/images/ResidentialProperties.jpg"],
   },
   alternates: { canonical: "/" },
@@ -59,10 +55,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
-        <link rel="icon" href="/images/logo-no-bg.png" type="image/png" />
-        <link rel="apple-touch-icon" href="/images/logo-no-bg.png" />
         {/* Google Tag Manager */}
         <script
           dangerouslySetInnerHTML={{
@@ -97,7 +91,7 @@ export default function RootLayout({
               url: "https://www.propertyspecialist.in",
               image: "https://www.propertyspecialist.in/images/logo-no-bg.png",
               logo: "https://www.propertyspecialist.in/images/logo-no-bg.png",
-              areaServed: ["Vrindavan", "Mathura", "Sonipat", "Gurgaon", "Delhi NCR", "Noida"],
+              areaServed: ["Delhi NCR", "Sonipat", "Gurgaon", "Noida", "Vrindavan", "Mathura", "Ayodhya", "Khatu Shyam", "Sikar"],
               address: {
                 "@type": "PostalAddress",
                 streetAddress:
