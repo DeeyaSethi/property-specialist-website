@@ -3,6 +3,7 @@ import Image from "next/image";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
 import Badge from "../(site)/components/ui/Badge";
+import Hero from "../(site)/components/ui/Hero";
 import ListingsBrowser from "../(site)/components/ListingsBrowser";
 import { getListings } from "../lib/listings";
 import { TEL_HREF, whatsapp } from "../lib/contact";
@@ -87,53 +88,30 @@ export default async function ListingsPage() {
   return (
     <main className="font-sans">
       {/* Hero */}
-      <Section bg="gradient" size="lg" width="wide" className="overflow-hidden">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="text-center lg:text-left">
-            <div className="mb-6 flex justify-center lg:justify-start">
-              <Badge>Plots &amp; farmland in Delhi NCR &amp; Vrindavan</Badge>
-            </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-5">
-              Plots and farmland worth buying, in Sonipat, Gurgaon and Vrindavan
-            </h1>
-            <p className="text-lg md:text-xl text-gray-600 mb-7 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              We help you find the right plot, tell you what it is actually worth, and check the title and
-              approvals before you pay a rupee. We walk the site with you and stay with you right through
-              registry.
-            </p>
-            <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-2 text-sm font-medium text-(--color-navy) mb-8">
-              <span>16 years in real estate</span>
-              <span className="text-(--color-gold)">&middot;</span>
-              <span>&#8377;250 crore+ in deals closed</span>
-              <span className="text-(--color-gold)">&middot;</span>
-              <span>Sonipat, Gurgaon and Vrindavan</span>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-              <Button href={TEL_HREF}>Call now</Button>
-              <Button
-                href={whatsapp("Hi Property Specialist, I'd like to see some plots")}
-                target="_blank"
-                rel="noopener noreferrer"
-                variant="secondary"
-              >
-                WhatsApp us
-              </Button>
-            </div>
-          </div>
-          <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
-              <Image
-                src="/images/delhi-ncr-aerial.jpg"
-                alt="Aerial view of a residential plotted township in Delhi NCR"
-                fill
-                sizes="(max-width: 1024px) 90vw, 560px"
-                className="object-cover"
-                priority
-              />
-            </div>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/delhi-ncr-aerial.jpg"
+        imageAlt="Aerial view of a residential plotted township in Delhi NCR"
+        badge="Plots & farmland in Delhi NCR & Vrindavan"
+        size="tall"
+        title="Plots and farmland worth buying, in Sonipat, Gurgaon and Vrindavan"
+        subtitle="We help you find the right plot, tell you what it is actually worth, and check the title and approvals before you pay a rupee. We walk the site with you and stay with you right through registry."
+        stats={[
+          { value: "16 yrs", label: "in real estate" },
+          { value: "₹250 cr+", label: "in deals closed" },
+        ]}
+      >
+        <Button href={TEL_HREF} variant="gold">
+          Call now
+        </Button>
+        <Button
+          href={whatsapp("Hi Property Specialist, I'd like to see some plots")}
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outlineLight"
+        >
+          WhatsApp us
+        </Button>
+      </Hero>
 
       {/* Areas we cover */}
       <Section bg="white" width="wide" className="border-t border-gray-200">

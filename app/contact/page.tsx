@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Section from "../(site)/components/ui/Section";
-import Badge from "../(site)/components/ui/Badge";
 import Button from "../(site)/components/ui/Button";
+import Hero from "../(site)/components/ui/Hero";
 import ContactForm from "../(site)/components/ContactForm";
 import { TEL_HREF, PHONE_DISPLAY_FULL, EMAIL, whatsapp } from "../lib/contact";
 
@@ -16,20 +16,13 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <main className="font-sans">
-      <Section bg="gradient" size="lg">
-        <div className="max-w-3xl">
-          <div className="mb-6">
-            <Badge>Get in touch</Badge>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-4">
-            Contact us
-          </h1>
-          <p className="text-lg md:text-xl text-gray-600">
-            Whether you are buying land, arranging a home loan, or funding a project, tell us what you need
-            and we will get back to you quickly. We answer the phone every day, 9 AM to 7 PM.
-          </p>
-        </div>
-      </Section>
+      <Hero
+        image="/images/DelhiNCRSkyline.jpg"
+        imageAlt="Property Specialist, plots and funding across Delhi NCR"
+        badge="Get in touch"
+        title="Contact us"
+        subtitle="Whether you are buying land, arranging a home loan, or funding a project, tell us what you need and we will get back to you quickly. We answer the phone every day, 9 AM to 7 PM."
+      />
 
       <Section bg="white">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-14">

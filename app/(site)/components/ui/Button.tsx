@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode, MouseEventHandler } from "react";
 
-type Variant = "primary" | "secondary" | "ghost";
+type Variant = "primary" | "secondary" | "ghost" | "gold" | "outlineLight";
 
 const base =
   "inline-flex items-center justify-center gap-2 rounded-xl px-7 py-3.5 text-base font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-(--color-gold) focus:ring-offset-2";
@@ -12,6 +12,10 @@ const variants: Record<Variant, string> = {
   secondary:
     "bg-white border-2 border-(--color-navy) text-(--color-navy) hover:bg-(--color-navy) hover:text-white hover:-translate-y-0.5",
   ghost: "text-(--color-navy) hover:text-(--color-gold)",
+  // For dark/overlay backgrounds (e.g. the hero): gold fill, and a light outline.
+  gold: "bg-(--color-royal-gold) text-(--color-navy) shadow-sm hover:bg-(--color-dark-gold) hover:text-white hover:-translate-y-0.5",
+  outlineLight:
+    "border-2 border-white/60 text-white hover:bg-white hover:text-(--color-navy) hover:-translate-y-0.5",
 };
 
 type ButtonProps = {

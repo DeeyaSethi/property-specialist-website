@@ -14,18 +14,19 @@ const COLUMNS = [
   {
     title: "Services",
     links: [
-      { href: "/buyers", label: "Home buyers" },
-      { href: "/investors", label: "Investors" },
-      { href: "/finance", label: "Finance & loans" },
-      { href: "/project-finance", label: "Project finance" },
+      { href: "/buyers", label: "Buyers & investors" },
+      { href: "/finance", label: "Finance & funding" },
     ],
   },
   {
     title: "Locations",
     links: [
+      { href: "/plots-in-delhi-ncr", label: "Plots in Delhi NCR" },
       { href: "/plots-in-sonipat", label: "Plots in Sonipat" },
       { href: "/plots-in-gurgaon", label: "Plots in Gurgaon" },
       { href: "/farmland-near-vrindavan", label: "Farmland near Vrindavan" },
+      { href: "/plots-in-ayodhya", label: "Plots in Ayodhya" },
+      { href: "/plots-in-khatu-shyam", label: "Plots in Khatu Shyam" },
     ],
   },
 ];

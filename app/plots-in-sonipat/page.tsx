@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
+import Hero from "../(site)/components/ui/Hero";
 import CityListings from "../(site)/components/CityListings";
 import { TEL_HREF, whatsapp } from "../lib/contact";
 
@@ -17,21 +17,25 @@ export const metadata: Metadata = {
 export default async function PlotsInSonipatPage() {
   return (
     <main className="font-sans">
-      <Section bg="gradient" size="lg">
-        <div className="max-w-3xl">
-          <div className="mb-6">
-            <Badge>Sonipat &amp; Kundli, Haryana</Badge>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-5">Plots &amp; farmland in Sonipat &amp; Kundli</h1>
-          <p className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
-            Where to buy near NH-44, the KMP Expressway and the Rajiv Gandhi Education City belt, and what to check before you pay.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3">
-            <Button href={TEL_HREF}>Call us</Button>
-            <Button href={whatsapp("Hi, I'm looking for plots in Sonipat")} target="_blank" rel="noopener noreferrer" variant="secondary">Ask on WhatsApp</Button>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/sonipat-farmhouse.png"
+        imageAlt="Plots and farmland in Sonipat and Kundli"
+        badge="Sonipat & Kundli, Haryana"
+        title="Plots & farmland in Sonipat & Kundli"
+        subtitle="Where to buy near NH-44, the KMP Expressway and the Rajiv Gandhi Education City belt, and what to check before you pay."
+      >
+        <Button href={TEL_HREF} variant="gold">
+          Call us
+        </Button>
+        <Button
+          href={whatsapp("Hi, I'm looking for plots in Sonipat")}
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outlineLight"
+        >
+          Ask on WhatsApp
+        </Button>
+      </Hero>
 
       <CityListings city="Sonipat" title="Plots we have in Sonipat right now" />
 

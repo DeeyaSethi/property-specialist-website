@@ -3,12 +3,18 @@ import Image from "next/image";
 import Section from "./(site)/components/ui/Section";
 import Button from "./(site)/components/ui/Button";
 import Badge from "./(site)/components/ui/Badge";
+import Hero from "./(site)/components/ui/Hero";
 import Accordion from "./(site)/components/ui/Accordion";
 import { TEL_HREF, PHONE_DISPLAY, whatsapp } from "./lib/contact";
 
-const CITIES = ["Sonipat", "Gurgaon", "Vrindavan"] as const;
 
 const LOCATIONS = [
+  {
+    name: "Delhi NCR",
+    img: "/images/DelhiNCRSkyline.jpg",
+    href: "/plots-in-delhi-ncr",
+    line: "Plotted and farmhouse land across Sonipat, Gurgaon and the Greater Noida belt.",
+  },
   {
     name: "Sonipat",
     img: "/images/sonipat-farmhouse.png",
@@ -26,6 +32,18 @@ const LOCATIONS = [
     img: "/images/vrindavan-luxury.png",
     href: "/farmland-near-vrindavan",
     line: "Plots and farmland near the temples, Parikrama Marg and the Yamuna Expressway.",
+  },
+  {
+    name: "Ayodhya",
+    img: "/images/ayodhya.jpg",
+    href: "/plots-in-ayodhya",
+    line: "Plots near the Ram Mandir, the new airport and the Naya Ayodhya belt.",
+  },
+  {
+    name: "Khatu Shyam",
+    img: "/images/khatu-shyam.jpg",
+    href: "/plots-in-khatu-shyam",
+    line: "Land near the Khatu Shyam Ji temple, for second homes, guesthouses and holding.",
   },
 ];
 
@@ -45,7 +63,7 @@ export default function Home() {
                 name: "Which areas do you serve?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Delhi NCR (Sonipat, Gurgaon, Delhi) and Vrindavan, plus the areas nearby.",
+                  text: "Delhi NCR (Sonipat, Gurgaon, Delhi), Vrindavan, Ayodhya and Khatu Shyam, plus the areas nearby.",
                 },
               },
               {
@@ -53,7 +71,7 @@ export default function Home() {
                 name: "What types of land do you cover?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Mainly residential plots, farmland and farmhouse plots across Vrindavan, Sonipat and Gurgaon.",
+                  text: "Mainly residential plots, farmland and farmhouse plots across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam.",
                 },
               },
               {
@@ -61,7 +79,7 @@ export default function Home() {
                 name: "Do you arrange finance as well?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Yes. For buyers we arrange home loans and loan against property. For builders and developers we arrange larger project funding, from ₹20 crore upward, through banks and NBFCs. Mention it when you call and we will take it from there.",
+                  text: "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹500 crore and above, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
                 },
               },
               {
@@ -95,68 +113,39 @@ export default function Home() {
       </div>
 
       {/* Hero */}
-      <Section bg="gradient" size="lg" width="wide" className="overflow-hidden">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="text-center lg:text-left animate-fade-in-up">
-            <div className="mb-6 flex justify-center lg:justify-start">
-              <Badge>Property &amp; finance, since 2010</Badge>
-            </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-(--color-navy) leading-[1.1] mb-4">
-              Plots, farmland and the finance to buy them
-            </h1>
-            <p className="text-xl md:text-2xl font-semibold text-(--color-navy)/80 mb-5">
-              In Sonipat, Gurgaon and Vrindavan
-            </p>
-            <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-              We help you find the right land and check the title and approvals, and we arrange home loans and
-              project funding when you need them. Straight answers, and we walk the site with you.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start mb-10">
-              <Button href="#contact">Talk to us</Button>
-            </div>
-            <div>
-              <p className="text-xs font-semibold text-(--color-navy)/70 uppercase tracking-[0.18em] mb-3">
-                Where we work
-              </p>
-              <div className="flex flex-wrap gap-2.5 justify-center lg:justify-start">
-                {CITIES.map((city) => (
-                  <a
-                    key={city}
-                    href="#where-we-work"
-                    className="rounded-full border border-(--color-navy)/25 bg-white px-5 py-2 text-sm font-semibold text-(--color-navy) hover:border-(--color-navy) hover:bg-(--color-navy) hover:text-white transition-colors"
-                  >
-                    {city}
-                  </a>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-md lg:max-w-none animate-fade-in-up">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
-              <Image
-                src="/images/ResidentialProperties.jpg"
-                alt="Residential plots and farmland in Delhi NCR"
-                fill
-                sizes="(max-width: 1024px) 90vw, 560px"
-                className="object-cover"
-                priority
-              />
-            </div>
-            <div className="absolute -bottom-5 left-4 sm:left-6 flex items-center gap-3 rounded-2xl bg-white px-5 py-3.5 shadow-lg ring-1 ring-black/5">
-              <div className="font-serif text-3xl font-bold text-(--color-navy) leading-none">
-                16<span className="text-base font-semibold"> yrs</span>
-              </div>
-              <div className="h-9 w-px bg-gray-200" />
-              <div className="text-sm text-gray-600 leading-snug">
-                In real estate
-                <br />
-                &#8377;250 cr+ closed
-              </div>
-            </div>
-          </div>
-        </div>
-      </Section>
+      <Hero
+        image="/images/ResidentialProperties.jpg"
+        imageAlt="Residential plots and farmland in Delhi NCR"
+        badge="Property & finance, since 2010"
+        size="tall"
+        title="Real estate and finance, under one roof"
+        subtitle={
+          <>
+            Plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam, plus the funding behind
+            them, from home loans to project finance of &#8377;500 crore and above.
+          </>
+        }
+        note={
+          <>
+            Or call{" "}
+            <a href={TEL_HREF} className="font-semibold text-white hover:text-(--color-royal-gold)">
+              {PHONE_DISPLAY}
+            </a>{" "}
+            to talk to Manoj. Every day, 9 AM to 7 PM.
+          </>
+        }
+        stats={[
+          { value: "16 yrs", label: "in real estate" },
+          { value: "₹250 cr+", label: "closed since 2010" },
+        ]}
+      >
+        <Button href="/listings" variant="gold">
+          See available plots
+        </Button>
+        <Button href="/finance" variant="outlineLight">
+          Home loans &amp; funding
+        </Button>
+      </Hero>
 
       {/* What we do - the two verticals */}
       <Section bg="white" width="wide" className="border-t border-gray-200">
@@ -193,10 +182,7 @@ export default function Home() {
                   Browse plots &rarr;
                 </Link>
                 <Link href="/buyers" className="text-sm font-medium text-gray-500 hover:text-(--color-navy)">
-                  For home buyers
-                </Link>
-                <Link href="/investors" className="text-sm font-medium text-gray-500 hover:text-(--color-navy)">
-                  For investors
+                  For buyers &amp; investors
                 </Link>
               </div>
             </div>
@@ -214,20 +200,20 @@ export default function Home() {
             <div className="p-7 flex-1 flex flex-col">
               <h3 className="text-2xl font-bold text-(--color-navy) mb-2">Finance &amp; funding</h3>
               <p className="text-gray-600 mb-5 flex-1">
-                The other side is the money. For a home buyer, that means a home loan, a loan against
-                property, or support if you are buying from abroad. For a builder or a business, it means
-                project funding from &#8377;20 crore upward, arranged through banks and NBFCs we deal with
-                regularly.
+                The other side is the money, and it is where we do our biggest work. For builders, developers,
+                promoters and HNIs, that means high-value funding from &#8377;20 crore to &#8377;500 crore and
+                above, arranged through banks and NBFCs. For a home buyer, it means a home loan, a loan against
+                property, or support if you are buying from abroad.
               </p>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-                <Link href="/finance" className="font-semibold text-(--color-navy) hover:text-(--color-gold)">
-                  Home loans &amp; LAP &rarr;
-                </Link>
                 <Link
-                  href="/project-finance"
+                  href="/finance#builders"
                   className="font-semibold text-(--color-navy) hover:text-(--color-gold)"
                 >
-                  Project finance for builders &rarr;
+                  Funding for builders &amp; developers &rarr;
+                </Link>
+                <Link href="/finance#buyers" className="text-sm font-medium text-gray-500 hover:text-(--color-navy)">
+                  Home loans &amp; LAP
                 </Link>
               </div>
             </div>
@@ -239,7 +225,9 @@ export default function Home() {
       <Section id="where-we-work" bg="muted" width="wide" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-(--color-navy) mb-3">Where we work</h2>
-          <p className="text-lg text-gray-600">Plots and farmland across three markets we know well.</p>
+          <p className="text-lg text-gray-600">
+            Plots and farmland across Delhi NCR and the temple towns we know well.
+          </p>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {LOCATIONS.map((loc) => (
@@ -311,19 +299,19 @@ export default function Home() {
                   id: "areas",
                   question: "Which areas do you serve?",
                   answer:
-                    "Delhi NCR (Sonipat, Gurgaon, Delhi) and Vrindavan, plus the areas nearby.",
+                    "Delhi NCR (Sonipat, Gurgaon, Delhi), Vrindavan, Ayodhya and Khatu Shyam, plus the areas nearby.",
                 },
                 {
                   id: "types",
                   question: "What types of land do you cover?",
                   answer:
-                    "Mainly residential plots, farmland and farmhouse plots across Vrindavan, Sonipat and Gurgaon.",
+                    "Mainly residential plots, farmland and farmhouse plots across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam.",
                 },
                 {
                   id: "finance",
                   question: "Do you arrange finance as well?",
                   answer:
-                    "Yes. For buyers we arrange home loans and loan against property. For builders and developers we arrange larger project funding, from ₹20 crore upward, through banks and NBFCs. Mention it when you call and we will take it from there.",
+                    "Yes, and it is a big part of what we do. For builders, developers, promoters and HNIs we arrange high-value funding, from ₹20 crore to ₹500 crore and above, through banks and NBFCs. For home buyers we arrange home loans and loan against property. Mention it when you call and we will take it from there.",
                 },
                 {
                   id: "different",
