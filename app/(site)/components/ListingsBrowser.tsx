@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import type { Listing } from "../../lib/listings";
 import ListingCard from "./ListingCard";
 
-const CITY_ORDER = ["Sonipat", "Gurgaon", "Vrindavan"];
+const CITY_ORDER = ["Delhi NCR", "Sonipat", "Gurgaon", "Vrindavan", "Ayodhya", "Khatu Shyam"];
 
 export default function ListingsBrowser({ listings }: { listings: Listing[] }) {
   const cities = useMemo(() => {

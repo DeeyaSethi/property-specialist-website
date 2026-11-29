@@ -153,7 +153,7 @@ export default function FinancePage() {
               "High-value funding from ₹20 crore to ₹3,000 crore for builders, developers, promoters and HNIs, arranged through banks and NBFCs, plus home loans, loan against property and NRI support for buyers.",
             url: "https://www.propertyspecialist.in/finance",
             telephone: "+919910070102",
-            areaServed: ["Delhi NCR", "Delhi", "Gurgaon", "Sonipat", "Vrindavan", "India"],
+            areaServed: ["Delhi NCR", "Delhi", "Gurgaon", "Sonipat", "Vrindavan", "Ayodhya", "Khatu Shyam", "India"],
             serviceType: [
               "Builder and developer finance",
               "Real estate project finance",
