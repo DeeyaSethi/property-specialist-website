@@ -21,7 +21,6 @@ export default function PlotsInAyodhyaPage() {
       <Hero
         image="/images/ayodhya.jpg"
         imageAlt="A new road into the Ayodhya temple town with spires over the river"
-        badge="Ayodhya, Uttar Pradesh"
         title="Plots in and around Ayodhya"
         subtitle={
           <>

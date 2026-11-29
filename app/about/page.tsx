@@ -22,7 +22,6 @@ export default function AboutPage() {
       <Hero
         image="/images/hero-investors.jpg"
         imageAlt="Manoj Sethi, Property Specialist"
-        badge="About Property Specialist"
         size="tall"
         title="Manoj Sethi"
         subtitle="I started in real estate in 2010, and I have spent the years since helping families and investors buy plots and farmland across Delhi NCR, Vrindavan, Ayodhya and Khatu Shyam. I would rather lose a sale than put you on the wrong piece of land."

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Section from "../(site)/components/ui/Section";
 import Button from "../(site)/components/ui/Button";
-import Badge from "../(site)/components/ui/Badge";
 import Hero from "../(site)/components/ui/Hero";
 import { TEL_HREF, whatsapp } from "../lib/contact";
 
@@ -52,7 +51,6 @@ export default function BuyersPage() {
       <Hero
         image="/images/ResidentialProperties.jpg"
         imageAlt="Residential plots and farmland in Delhi NCR"
-        badge="For buyers & investors"
         title="Buying or investing in a plot"
         subtitle="Whether it is a home to build on or land to hold, we shortlist a few plots that fit your budget, give you an honest read on what they are worth, check the paperwork, and take you to see them before you decide."
       >
@@ -120,9 +118,6 @@ export default function BuyersPage() {
 
       <Section id="contact" bg="muted" className="border-t border-gray-200">
         <div className="text-center max-w-2xl mx-auto">
-          <div className="mb-6 flex justify-center">
-            <Badge>Ready to buy or invest?</Badge>
-          </div>
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-(--color-navy)">Find the right plot</h2>
           <p className="text-lg mb-8 text-gray-600">
             Tell us your budget and what the land is for, a home or an investment, and we will show you what

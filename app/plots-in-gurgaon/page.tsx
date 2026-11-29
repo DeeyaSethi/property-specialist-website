@@ -20,7 +20,6 @@ export default async function PlotsInGurgaonPage() {
       <Hero
         image="/images/gurgaon-skyline.png"
         imageAlt="Plots and farmhouse land in Gurgaon"
-        badge="Gurgaon (Gurugram), Haryana"
         title="Plots & farmhouse land in Gurgaon"
         subtitle="The plot and farmhouse side of Gurgaon, from New Gurgaon and the Dwarka Expressway belt to the farmhouse pockets near Sohna, with a straight read on what your budget actually gets."
       >
